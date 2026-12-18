@@ -1,0 +1,21 @@
+# 签名材料（绝不入库）
+*.keystore
+*.jks
+debug.keystore
+
+# 构建中间产物
+module/out/
+module/dex/
+module/stubout/
+module/rescomp/
+module/*.apk
+dist/*.apk.tmp
+
+# 工具（自备）
+ecj.jar
+tools/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
